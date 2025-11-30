@@ -1,0 +1,193 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+/* Base Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #007bff;
+}
+
+.navbar-brand,
+.nav-link {
+    color: white !important;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* Navbar Link Hover */
+.navbar-nav .nav-item .nav-link {
+    padding: 8px 15px;
+    border-radius: 5px;
+    transition: background 0.3s, color 0.3s;
+}
+
+.navbar-nav .nav-item .nav-link:hover {
+    background: white;
+    color: #007bff !important;
+    box-shadow: 0px 0px 8px rgba(0, 123, 255, 0.5);
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 60px;
+    background: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+}
+
+/* Carousel */
+.carousel img {
+    height: 400px;
+    object-fit: cover;
+}
+
+/* Features */
+.features {
+    margin-top: 30px;
+}
+
+/* Feature Box */
+.feature-box {
+    padding: 20px;
+    border-radius: 10px;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 5px 15px rgba(0, 123, 255, 0.3);
+}
+
+/* Cards */
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* Department Section */
+.department-container {
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+.department-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.department-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Note Cards */
+.note-card {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+    transition: all 0.3s ease;
+}
+
+.note-card:hover {
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Download Button */
+.download-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.download-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Upload & Notes Containers */
+.upload-container,
+.notes-container {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Form Containers */
+.form-container {
+    max-width: 400px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Error Message */
+.error {
+    color: red;
+    font-size: 14px;
+    display: none;
+}
+
+/* Button Styles */
+.btn {
+    margin-bottom: 7px;
+}
+
+.log-btn {
+    background: blue;
+}
+
+/* Footer */
+.footer-div {
+    background-color: #707793;
+    color: white;
+}
+
+.footer {
+    background-color: gray;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-top: 30px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* Footer Links */
+.footer-link a,
+.social-link a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-link a:hover,
+.social-link a:hover {
+    text-decoration: underline;
+}

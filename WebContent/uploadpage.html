@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upload Notes - Notes Sharing Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">EasyNotes</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+             <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <!-- <li class="nav-item"><a class="nav-link" href="uploadpage.html">Upload Notes</a></li> -->
+                    <li class="nav-item"><a href="uploadpage.html" class=" nav-link text-white text-decoration-none">Upload</a></li>
+                    
+                    <li class="nav-item"><a class="nav-link" href="display.jsp">Notes</a></li>
+					<li class="nav-item"><a class="nav-link" href="ProfileServlet">Profile</a> </li>
+                    <li class="nav-item"><a class="nav-link btn btn-danger text-white px-3" href="LogoutServlet">Logout</a> </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Upload Form -->
+    <section class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="card shadow p-4">
+                    <h4 class="text-center">Upload Your Notes</h4>
+                    <p class="text-center text-muted">Share your study materials with others.</p>
+
+                    <form action="UploadServlet" method="POST" enctype="multipart/form-data">
+                        <!-- Department Selection -->
+                        <div class="mb-3">
+                            <label for="department" class="form-label">Select Department</label>
+                            <select class="form-control" id="department" name="department" required>
+                                <option value="">-- Select Department --</option>
+                                <option>Computer Science</option>
+                                <option>Electronics</option>
+                                <option>Mechanical Engineering</option>
+                            </select>
+                        </div>
+
+                        <!-- Topic Name -->
+                        <div class="mb-3">
+                            <label for="topic" class="form-label">Topic Name</label>
+                            <input type="text" class="form-control" id="topic" name="topic" required>
+                        </div>
+
+                        <!-- Uploader Name -->
+                        <div class="mb-3">
+                            <label for="uploader" class="form-label">Your Name</label>
+                            <input type="text" class="form-control" id="uploader" name="uploader" required>
+                        </div>
+
+                        <!-- File Upload -->
+                        <div class="mb-3">
+                            <label for="file" class="form-label">Upload PDF</label>
+                            <input type="file" class="form-control" id="file" name="file" accept="application/pdf" required>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-primary w-100">Upload</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+
+      <!-- foooter -->
+        <footer class="bg-dark text-white mt-5 p-4 text-center footer-div">
+    <div class="container">
+        <div class="row">
+            <!-- Quick Links -->
+             <div class="col-md-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled footer-link">
+                    <li><a href="index.html" class="text-white text-decoration-none">Upload Page</a></li>
+                    <li><a href="display.jsp" class="text-white text-decoration-none">Display</a></li>
+                    <li><a href="upload.html" class="text-white text-decoration-none">Uplaode </a></li>
+                    <li><a href="registration.html" class="text-white text-decoration-none">Registration</a></li>
+                   
+                   <li class="nav-item">
+    <a class="nav-link btn btn-danger text-white px-3" href="LogoutServlet">Logout</a>
+</li>
+                    <li><a href="login.html" class="text-white text-decoration-none">Login</a></li>
+                </ul>
+            </div>
+            <!-- Contact Info -->
+            <div class="col-md-4">
+                <h5>Contact Us</h5>
+                <p>Email: studyhum.imran@gmail.com</p>
+                <p>Phone: +91 9763353712</p>
+                <p>Address: Pune, India</p>
+            </div>
+
+
+            <!-- Social Media Links -->
+            <div class="col-md-4 social-link">
+                <h5>Follow Us</h5>
+                <a href="https://www.linkedin.com/in/imran-pathan-8a5678249/" class="text-white me-3"><i class="fab fa-linkedin fa-2x"></i>Linkedin</a>
+                <a href="https://www.facebook.com/profile.php?id=100033023866119" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i>Facbook</a>
+                <a href="https://www.instagram.com/its_immmu/" class="text-white me-3"><i class="fab fa-twitter fa-2x"></i>Instagram</a>
+            </div>
+        </div>
+        <hr class="bg-light">
+        <p class="mb-0">© 2025 Notes Sharing Platform | All Rights Reserved</p>
+    </div>
+</footer>  
+
+ 
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

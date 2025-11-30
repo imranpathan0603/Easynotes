@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration - Notes Sharing Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+
+    <script>
+        function validateForm() {
+            let name = document.getElementById("name").value.trim();
+            let number = document.getElementById("number").value.trim();
+            let college = document.getElementById("college").value.trim();
+            let password = document.getElementById("password").value.trim();
+
+            let namePattern = /^[A-Za-z ]+$/;
+            let numberPattern = /^\d{10}$/; // Exactly 10 digits
+
+            if (!namePattern.test(name)) {
+                alert("Please enter a valid name (only letters allowed).");
+                return false;
+            }
+            if (!numberPattern.test(number)) {
+                alert("Please enter a valid 10-digit phone number.");
+                return false;
+            }
+            if (college === "") {
+                showErrorMessage("collegeError", "College name cannot be empty!");
+                return false;
+            } else {
+                hideErrorMessage("collegeError");
+            }
+            if (password.length < 6) {
+                alert("Password must be at least 6 characters long.");
+                return false;
+            }
+            return true;
+        }
+
+        function showErrorMessage(id, message) {
+            let errorElement = document.getElementById(id);
+            errorElement.innerText = message;
+            errorElement.style.display = "block";
+        }
+
+        function hideErrorMessage(id) {
+            let errorElement = document.getElementById(id);
+            errorElement.style.display = "none";
+        }
+
+        function checkCollege() {
+            let college = document.getElementById("college").value.trim();
+            if (college === "") {
+                showErrorMessage("collegeError", "College name cannot be empty!");
+            } else {
+                hideErrorMessage("collegeError");
+            }
+        }
+    </script>
+
+    <style>
+        .error-message {
+            color: red;
+            font-size: 14px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h3 class="text-center">Register</h3>
+            <form onsubmit="return validateForm()" action="RegisterServlet" method="post">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" name="rname" required>
+                </div>
+                <div class="mb-3">
+                    <label for="number" class="form-label">Phone Number</label>
+                    <input type="text" class="form-control" id="number" name="rnumber" required>
+                </div>
+                <div class="mb-3">
+                    <label for="college" class="form-label">College/Institute Name</label>
+                    <input type="text" class="form-control" id="college" name="rcollege" required oninput="checkCollege()">
+                    <div id="collegeError" class="error-message"></div>
+                </div>
+                <div class="mb-3">
+                    <label for="password" class="form-label">Password</label>
+                    <input type="password" class="form-control" id="password" name="rpassword" required>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+                  <button type="button" class="btn btn-secondary w-100 mt-2 reg-btn" onclick="location.href='login.html'">Login</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
